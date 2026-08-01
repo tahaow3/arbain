@@ -35,9 +35,11 @@ backgroundMove 15s ease infinite;
 
 color:white;
 
-height:100vh;
+min-height:100vh;
 
-overflow:hidden;
+overflow-x:hidden;
+
+overflow-y:auto;
 
 }
 
@@ -58,7 +60,6 @@ background-position:0% 50%;
 }
 
 }
-
 
 
 
@@ -115,7 +116,9 @@ background-position:0% 50%;
 
 
 
-/* لوگوها */
+/* =========================
+          LOGO
+========================= */
 
 
 .logo{
@@ -157,6 +160,11 @@ left:20px;
 
 
 
+/* =========================
+          HEADER TEXT
+========================= */
+
+
 header h1{
 
 font-size:38px;
@@ -179,7 +187,7 @@ font-size:18px;
 color:#b7e36b;
 
 }
-/* =========================
+ /* =========================
         STREAM GRID
 ========================= */
 
@@ -201,7 +209,6 @@ grid-template-rows:repeat(3,minmax(0,1fr));
 gap:12px;
 
 }
-
 
 
 
@@ -229,7 +236,7 @@ min-height:0;
 /* نور متحرک دور کارت */
 
 box-shadow:
-0 0 20px rgba(255,215,0,.25);
+0 0 20px rgba(255,215,gold,.25);
 
 animation:
 streamGlow 4s ease-in-out infinite;
@@ -271,6 +278,7 @@ box-shadow:
 
 
 
+
 .stream:hover{
 
 transform:scale(1.02);
@@ -282,6 +290,8 @@ box-shadow:
 0 0 45px rgba(255,215,0,.9);
 
 }
+
+
 
 
 
@@ -323,6 +333,8 @@ box-shadow:
 0 0 10px #FFD700;
 
 }
+
+
 
 
 
@@ -414,6 +426,7 @@ background-position:
 
 
 
+
 /* =========================
           VIDEO
 ========================= */
@@ -446,6 +459,8 @@ justify-content:center;
 
 
 
+
+
 .video video{
 
 
@@ -465,6 +480,14 @@ background:#000;
 
 
 }
+
+
+
+
+
+
+
+
 /* =========================
             FOOTER
 ========================= */
@@ -493,12 +516,7 @@ text-shadow:
 
 
 }
-
-
-
-
-
-/* =========================
+ /* =========================
             TABLET
 ========================= */
 
@@ -508,7 +526,11 @@ text-shadow:
 
 body{
 
-overflow:auto;
+min-height:100vh;
+
+overflow-x:hidden;
+
+overflow-y:auto;
 
 }
 
@@ -519,10 +541,18 @@ overflow:auto;
 
 height:auto;
 
+width:94%;
+
 
 grid-template-columns:
 
 repeat(2,1fr);
+
+
+grid-template-rows:auto;
+
+
+gap:12px;
 
 
 }
@@ -532,7 +562,7 @@ repeat(2,1fr);
 .stream{
 
 
-min-height:200px;
+min-height:260px;
 
 
 }
@@ -542,10 +572,11 @@ min-height:200px;
 .video{
 
 
-height:170px;
+height:220px;
 
 
 }
+
 
 
 
@@ -563,9 +594,12 @@ top:12px;
 
 
 
+
 .logo-right{
 
+
 right:10px;
+
 
 }
 
@@ -573,9 +607,12 @@ right:10px;
 
 .logo-left{
 
+
 left:10px;
 
+
 }
+
 
 
 
@@ -586,6 +623,7 @@ height:130px;
 
 
 }
+
 
 
 header h1{
@@ -613,28 +651,32 @@ font-size:32px;
 
 
 
-.container{
+body{
 
+min-height:100vh;
 
-grid-template-columns:
+overflow-x:hidden;
 
-1fr;
-
+overflow-y:auto;
 
 }
+
+
 
 
 
 header{
 
 
-height:120px;
+height:auto;
 
+min-height:120px;
 
-padding-top:18px;
+padding:18px 10px;
 
 
 }
+
 
 
 
@@ -645,17 +687,14 @@ header h1{
 font-size:22px;
 
 
-padding:
-
-0 60px;
+padding:0 65px;
 
 
-line-height:
-
-1.5;
+line-height:1.5;
 
 
 }
+
 
 
 
@@ -666,6 +705,7 @@ font-size:15px;
 
 
 }
+
 
 
 
@@ -682,12 +722,9 @@ height:50px;
 top:10px;
 
 
-filter:
-
-drop-shadow(0 0 6px #FFD700);
-
-
 }
+
+
 
 
 
@@ -698,6 +735,8 @@ right:8px;
 
 
 }
+
+
 
 
 
@@ -712,6 +751,55 @@ left:8px;
 
 
 
+
+
+.container{
+
+
+height:auto;
+
+
+width:94%;
+
+
+display:grid;
+
+
+grid-template-columns:
+
+1fr;
+
+
+grid-template-rows:auto;
+
+
+gap:15px;
+
+
+margin:15px auto;
+
+
+}
+
+
+
+
+
+.stream{
+
+
+min-height:250px;
+
+
+height:auto;
+
+
+}
+
+
+
+
+
 .stream:hover{
 
 
@@ -719,6 +807,86 @@ transform:none;
 
 
 }
+
+
+
+
+
+.video{
+
+
+height:200px;
+
+
+}
+
+
+
+
+
+
+.video video{
+
+
+width:100%;
+
+
+height:100%;
+
+
+object-fit:contain;
+
+
+}
+
+
+
+
+
+.title{
+
+
+font-size:14px;
+
+
+}
+
+
+
+
+
+.location{
+
+
+font-size:10px;
+
+
+padding:4px 8px;
+
+
+}
+
+
+
+
+
+footer{
+
+
+height:auto;
+
+
+min-height:50px;
+
+
+font-size:14px;
+
+
+padding:10px;
+
+
+}
+
 
 
 
