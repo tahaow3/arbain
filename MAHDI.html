@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>مانیتورینگ مجموعه اتحادیه رادیو و تلوزیون های اسلامی</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/hls.js@latest"></script>
+
+</head>
+
+<body>
+
+<header>
+
+<!-- لوگوی سمت چپ -->
+<img
+class="logo logo-left"
+src="https://s3.picofile.com/file/7992473331/_babol2011_blogfa_com_5.gif"
+alt="Logo">
+
+<h1>
+مانیتورینگ مجموعه اتحادیه رادیو و تلوزیون های اسلامی
+</h1>
+
+<p>
+پخش زنده مراسم اربعین حسینی
+</p>
+
+</header>
+
+<div class="container">
+
+<!-- استریم ۱ -->
+<div class="stream">
+
+<div class="location">
+📍 نجف
+</div>
+
+<div class="title">
+🟢 استریم ۱
+</div>
+
+<div class="video">
+<video
+class="stream-video"
+autoplay
+muted
+playsinline
+controls>
+</video>
+</div>
+
+</div>
+
+<!-- استریم ۲ -->
+<div class="stream">
+
+<div class="location">
+📍 عمود 285
+</div>
+
+<div class="title">
+🟢 استریم ۲
+</div>
+
+<div class="video">
+<video
+class="stream-video"
+autoplay
+muted
+playsinline
+controls>
+</video>
+</div>
+
+</div>
+
+<!-- استریم ۳ -->
+<div class="stream">
+
+<div class="location">
+📍 عمود 909
+</div>
+
+<div class="title">
+🟢 استریم ۳
+</div>
+
+<div class="video">
+<video
+class="stream-video"
+autoplay
+muted
+playsinline
+controls>
+</video>
+</div>
+
+</div>
+
+<!-- استریم ۴ -->
+<div class="stream">
+
+<div class="location">
+📍 عمود 833
+</div>
+
+<div class="title">
+🟢 استریم ۴
+</div>
+
+<div class="video">
+<video
+class="stream-video"
+autoplay
+muted
+playsinline
+controls>
+</video>
+</div>
+
+</div>
+
+<!-- استریم ۵ -->
+<div class="stream">
+
+<div class="location">
+📍 عمود 1090
+</div>
+
+<div class="title">
+🟢 استریم ۵
+</div>
+
+<div class="video">
+<video
+class="stream-video"
+autoplay
+muted
+playsinline
+controls>
+</video>
+</div>
+
+</div>
+<!-- استریم ۶ -->
+<div class="stream">
+
+<div class="location">
+📍 استودیو امیر
+</div>
+
+<div class="title">
+🟢 استریم ۶
+</div>
+
+<div class="video">
+<video class="stream-video"
+autoplay
+muted
+playsinline
+controls>
+</video>
+</div>
+
+</div>
+
+<!-- استریم ۷ -->
+<div class="stream">
+
+<div class="location">
+📍 الاولی
+</div>
+
+<div class="title">
+🟢 استریم ۷
+</div>
+
+<div class="video">
+<video class="stream-video"
+autoplay
+muted
+playsinline
+controls>
+</video>
+</div>
+
+</div>
+
+<!-- استریم ۸ -->
+<div class="stream">
+
+<div class="location">
+📍 آی نیوز
+</div>
+
+<div class="title">
+🟢 استریم ۸
+</div>
+
+<div class="video">
+<video class="stream-video"
+autoplay
+muted
+playsinline
+controls>
+</video>
+</div>
+
+</div>
+
+<!-- استریم ۹ -->
+<div class="stream">
+
+<div class="location">
+📍 الاتجاه
+</div>
+
+<div class="title">
+🟢 استریم ۹
+</div>
+
+<div class="video">
+<video class="stream-video"
+autoplay
+muted
+playsinline
+controls>
+</video>
+</div>
+
+</div>
+
+</div>
+
+<footer>
+
+السلام علی الحسین
+
+<br>
+
+و علی علی بن الحسین
+
+<br>
+
+و علی اولاد الحسین
+
+<br>
+
+و علی اصحاب الحسین
+
+</footer>
+
+<script>
+
+const streams = [
+
+"https://arbaeen.mostajir.online/memfs/18d674bb-32ab-4ccf-a152-41bb7d1d2b88.m3u8",
+
+"https://arbaeen.mostajir.online/memfs/91480028-6f49-4b92-a9f3-2623f24d8fc5.m3u8",
+
+"https://arbaeen.mostajir.online/memfs/0c740fd1-5d2d-4d97-b462-37c4674d2d83.m3u8",
+
+"https://arbaeen.mostajir.online/memfs/dc26e86e-6749-49e7-a5f5-b83b46492ef7.m3u8",
+
+"https://arbaeen.mostajir.online/memfs/3e120d08-c882-43b4-9f28-e86384d14e9b.m3u8",
+
+"https://arbaeen.mostajir.online/memfs/9e0bcc16-3b6d-4d65-a15d-c61cb5080180.m3u8",
+
+"https://63b03f7689049.streamlock.net/live/_definst_/1tv/playlist.m3u8",
+
+"https://63b03f7689049.streamlock.net/live/_definst_/34/playlist.m3u8",
+
+"https://63b03f7689049.streamlock.net/live/_definst_/33/playlist.m3u8"
+
+];
+
+const videos = document.querySelectorAll(".stream-video");
+
+videos.forEach((video,index)=>{
+
+video.muted = true;
+video.autoplay = true;
+video.playsInline = true;
+
+if(Hls.isSupported()){
+
+const hls = new Hls({
+
+liveSyncDurationCount:3,
+enableWorker:true
+
+});
+
+hls.loadSource(streams[index]);
+
+hls.attachMedia(video);
+
+hls.on(Hls.Events.MANIFEST_PARSED,function(){
+
+video.play().catch(()=>{});
+
+});
+
+}else if(video.canPlayType("application/vnd.apple.mpegurl")){
+
+video.src = streams[index];
+
+video.play().catch(()=>{});
+
+}
+
+});
+
+// رفرش خودکار هر 5 دقیقه
+setInterval(function(){
+
+location.reload();
+
+},300000);
+
+</script>
+
+</body>
+
+</html>
